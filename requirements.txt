@@ -1,0 +1,8 @@
+requests>=2.31,<3
+python-dotenv>=1,<2
+pycryptodome>=3.20,<5
+av>=16,<18
+Pillow>=10
+sherpa-onnx>=2.0.3,<3
+huggingface-hub>=1,<2
+crispasr @ https://github.com/CrispStrobe/CrispASR/releases/download/v0.8.56/crispasr-0.8.56%2Bvulkan-py3-none-win_amd64.whl#sha256=407a96dcb9569e7366ec6a8fbcf30f5be1de283decd0b488e12d080e5b156b05
